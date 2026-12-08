@@ -26,6 +26,10 @@ describe("mentionsUrgency", () => {
     expect(mentionsUrgency("since this morning there is an outage in EU")).toBe(true);
   });
 
+  it("matches urgent phrases regardless of case", () => {
+    expect(mentionsUrgency("Outage: Cannot log in")).toBe(true);
+  });
+
   it("ignores calm text", () => {
     expect(mentionsUrgency("Feature request: dark mode")).toBe(false);
   });
