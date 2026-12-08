@@ -40,6 +40,7 @@ curl 'localhost:3000/tickets?status=open&page=1&pageSize=20'
 | `test/unit/` | Unit tests. Run by `checks`. |
 | `test/health/` | Health scenarios. Run only by `health`. |
 | `scripts/` | Health runner and the failure reporter. |
+| `docs/` | Contracts, e.g. [the ticket CSV export](docs/csv-export-contract.md). |
 | `demo/` | Demo material: scenarios, signals, branch protection. |
 
 ## Workflows
